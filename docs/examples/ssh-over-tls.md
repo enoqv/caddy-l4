@@ -10,7 +10,7 @@ The SSH-over-TLS example shows how to multiplex HTTP/1.1 and SSH-in-TLS on a sin
 
 Note: SSH client support is required to connect to an SSH server over TLS.
 
-See also: https://github.com/mholt/caddy-l4/issues/101.
+See also: https://github.com/enoqv/caddy-l4/issues/101.
 
 ## Configuration
 

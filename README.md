@@ -44,12 +44,12 @@ Refer the docs for lists of [matchers](/docs/matchers.md) and [handlers](/docs/h
 The recommended way is to use [xcaddy](https://github.com/caddyserver/xcaddy):
 
 ```
-$ xcaddy build --with github.com/mholt/caddy-l4
+$ xcaddy build --with github.com/enoqv/caddy-l4
 ```
 
 Alternatively, to hack on the plugin code, you can clone it down, then build and run like so:
 
-1. Download or clone this repo: `git clone https://github.com/mholt/caddy-l4.git`
+1. Download or clone this repo: `git clone https://github.com/enoqv/caddy-l4.git`
 2. In the project folder, run `xcaddy` just like you would run `caddy`.
    For example: `xcaddy list-modules --versions` (you should see the `layer4` modules).
 
@@ -76,4 +76,4 @@ The following configuration examples are included in the documentation:
 - [TLS SNI Dynamic Upstreams](/docs/examples/tls_sni_dynamic_upstreams.md)
 
 Other examples could be found in the documentation files describing specific matchers and handlers, as well as in
-[issues](https://github.com/mholt/caddy-l4/issues) and [pull requests](https://github.com/mholt/caddy-l4/pulls).
+[issues](https://github.com/enoqv/caddy-l4/issues) and [pull requests](https://github.com/enoqv/caddy-l4/pulls).
